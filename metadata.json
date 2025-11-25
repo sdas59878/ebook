@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Lumina Library",
+  "description": "A modern, AI-enhanced eBook reader and discovery platform. Fetches thousands of public domain books via the Gutendex API. Features an AI Librarian (powered by Gemini) for personalized recommendations, summaries, and literary analysis. Includes a simulated backend for bookmarks using local storage.",
+  "requestFramePermissions": []
+}
